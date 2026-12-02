@@ -36,6 +36,9 @@ class RearangeArray{
         }
     }
 
+    public static void rearangeArr1(int[] ar){
+        
+    }
     public static void main(String[] args){
         Scanner scan = new Scanner(System.in);
         int n = scan.nextInt();
@@ -46,7 +49,8 @@ class RearangeArray{
         }
 
         // rearangeArr(ar);
-        rearangeArrRev(ar);
+        // rearangeArrRev(ar);
+        rearangeArr1(ar);
 
         for(int i = 0; i < ar.length; i++){
             System.out.print(ar[i] + " ");
