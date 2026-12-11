@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-class StringOperations{
+public class StringOperations{
 
     public static String reverse(String s){
         String t = "";

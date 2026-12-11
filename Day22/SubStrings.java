@@ -70,7 +70,7 @@ class SubStrings{
     }
 
     public static void longestPalindromeSubString(String s){
-        for(int size = s.length()-1; size >= 1; size--){
+        for(int size = s.length(); size >= 1; size--){
             for(int i = 0; i <= s.length()-size; i++){
                 String t = "";
                 for(int j = i; j < i+size; j++){
